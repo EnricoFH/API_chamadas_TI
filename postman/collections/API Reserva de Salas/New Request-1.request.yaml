@@ -1,0 +1,7 @@
+$kind: http-request
+name: New Request
+url: http://localhost:8080/salas
+method: GET
+auth:
+  type: noauth
+order: 2000

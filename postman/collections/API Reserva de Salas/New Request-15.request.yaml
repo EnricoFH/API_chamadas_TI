@@ -1,0 +1,8 @@
+$kind: http-request
+name: New Request
+url: http://localhost:8080/reservas?salaId=1&status=AGENDADA
+method: GET
+queryParams:
+  salaId: "1"
+  status: AGENDADA
+order: 16000

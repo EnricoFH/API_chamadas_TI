@@ -1,0 +1,8 @@
+$kind: collection
+auth:
+  - id: e5ac4c9d-4fa1-4c89-87de-0ef70ddd31d7
+    type: basic
+    name: Basic Auth
+    credentials:
+      username: avaliador
+      password: senai123

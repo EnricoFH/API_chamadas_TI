@@ -1,0 +1,24 @@
+$kind: http-request
+name: New Request
+url: http://localhost:8080/reservas
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"responsavel\": \"João Silva\",\r
+
+    \    \"emailResponsavel\": \"joao@email.com\",\r
+
+    \    \"quantidadeParticipantes\": 15,\r
+
+    \    \"dataHoraInicio\": \"2026-12-10T10:00:00\",\r
+
+    \    \"dataHoraFim\": \"2026-12-10T12:00:00\",\r
+
+    \    \"finalidade\": \"Reunião\",\r
+
+    \    \"salaId\": 1\r
+
+    }"
+order: 11000

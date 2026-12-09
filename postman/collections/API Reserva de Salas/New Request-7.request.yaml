@@ -1,0 +1,18 @@
+$kind: http-request
+name: New Request
+url: http://localhost:8080/salas
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"nome\": \"Laboratório A\",\r
+
+    \    \"localizacao\": \"Bloco 1\",\r
+
+    \    \"capacidade\": 0,\r
+
+    \    \"ativa\": true\r
+
+    }"
+order: 8000
